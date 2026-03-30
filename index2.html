@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>نظام قطع التذاكر - السفر والسياحة العراقي</title>
+  <style>
+    body {
+      font-family: "Tahoma", sans-serif;
+      background-color: #f4f7f9;
+      margin: 0;
+      padding: 0;
+      direction: rtl;
+    }
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    header img {
+      height: 50px;
+      vertical-align: middle;
+      margin-left: 10px;
+    }
+    h1 {
+      display: inline-block;
+      margin: 0;
+      font-size: 22px;
+    }
+    .container {
+      max-width: 600px;
+      margin: 30px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+    input, select, button {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+    button {
+      background-color: #27ae60;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #219150;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- شعار السفر والسياحة العراقي -->
+    <img src="logo.png" alt="شعار السفر والسياحة العراقي">
+    <h1>نظام قطع التذاكر</h1>
+  </header>
+
+  <div class="container">
+    <form>
+      <label for="name">الاسم الكامل</label>
+      <input type="text" id="name" name="name" placeholder="أدخل اسمك">
+
+      <label for="from">من</label>
+      <input type="text" id="from" name="from" placeholder="مدينة المغادرة">
+
+      <label for="to">إلى</label>
+      <input type="text" id="to" name="to" placeholder="مدينة الوصول">
+
+      <label for="date">تاريخ السفر</label>
+      <input type="date" id="date" name="date">
+
+      <label for="class">درجة السفر</label>
+      <select id="class" name="class">
+        <option value="economy">اقتصادية</option>
+        <option value="business">رجال الأعمال</option>
+        <option value="first">الأولى</option>
+      </select>
+
+      <button type="submit">احجز الآن</button>
+    </form>
+  </div>
+</body>
+</html>
